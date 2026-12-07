@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#ecfdf5"/><stop offset="1" stop-color="#bbf7d0"/></radialGradient>
+  <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7f73"/><stop offset="1" stop-color="#4b5d52"/></linearGradient>
+  <clipPath id="cu"><path d="M150 560 L148 410 Q150 360 195 355 L275 350
+    Q300 410 345 420 Q390 424 410 400
+    L480 420 Q600 462 668 498 Q706 520 702 560 Z"/></clipPath>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<g transform="translate(0,-75)">
+<ellipse cx="420" cy="655" rx="300" ry="26" fill="#000" opacity=".12"/>
+<g transform="rotate(-6 420 500)">
+  <path d="M150 600 L684 600 Q704 602 700 616 Q694 628 676 628 L164 628 Q140 628 140 614 Q140 602 150 600 Z" fill="#cbd5e1"/>
+  <path d="M132 548 L696 548 Q722 552 716 580 Q708 610 668 612 L158 612 Q124 610 124 584 Q124 556 132 548 Z" fill="#f8fafc"/>
+  <path d="M140 578 L708 578" stroke="#cbd5e1" stroke-width="3" opacity=".25"/>
+  <path d="M150 560 L148 410 Q150 360 195 355 L275 350
+    Q300 410 345 420 Q390 424 410 400
+    L480 420 Q600 462 668 498 Q706 520 702 560 Z" fill="url(#up)"/>
+  <path d="M600 470 Q672 500 700 540 L702 560 L585 560 Q570 510 600 470 Z" fill="#4b5d52" opacity=".55"/><path d="M148 430 Q140 500 150 548 L215 548 Q200 480 205 400 Z" fill="#4b5d52"/><path d="M215 530 Q380 455 600 505" stroke="#d9f99d" stroke-width="14" fill="none" stroke-linecap="round" opacity=".9"/><g clip-path="url(#cu)"><path d="M150 400 Q420 370 700 440" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 418 Q420 388 700 458" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 436 Q420 406 700 476" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 454 Q420 424 700 494" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 472 Q420 442 700 512" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 490 Q420 460 700 530" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 508 Q420 478 700 548" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 526 Q420 496 700 566" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/><path d="M150 544 Q420 514 700 584" stroke="#4b5d52" stroke-width="3" fill="none" opacity=".45"/></g><path d="M190 362 Q235 348 270 354 Q290 398 330 406" stroke="#1f2937" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/><rect x="138" y="354" width="22" height="70" rx="9" fill="#d9f99d"/>
+</g></g>
+<text x="400" y="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="8" fill="#000" opacity=".18">FITSHOES</text>
+</svg>

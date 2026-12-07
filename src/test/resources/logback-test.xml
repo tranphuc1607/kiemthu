@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Chỉ dùng khi chạy test. Các test cố ý đi vào nhánh lỗi (ZaloPay/Gemini lỗi, JSON hỏng...) nên ứng dụng ghi log
+     WARN/ERROR kèm stack trace; tắt log của com.fitshoes để kết quả test trên terminal dễ đọc.
+     Muốn xem log khi gỡ lỗi: đổi level="OFF" thành level="DEBUG". -->
+<configuration>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+    <logger name="com.fitshoes" level="OFF"/>
+    <root level="WARN">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>

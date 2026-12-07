@@ -1,0 +1,55 @@
+spring:
+  application:
+    name: fitshoes
+  config:
+    # Nạp biến môi trường từ file .env (nếu có) ở thư mục chạy ứng dụng
+    import: optional:file:./.env[.properties]
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:fitshoes}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Ho_Chi_Minh&characterEncoding=UTF-8
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update          # production: đổi thành validate và quản lý schema bằng Flyway/Liquibase
+    properties:
+      hibernate:
+        format_sql: false
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+  jackson:
+    default-property-inclusion: non_null
+
+server:
+  port: ${PORT:8081}
+  error:
+    include-message: never
+    include-stacktrace: never
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:}
+    expiration-hours: ${JWT_EXPIRATION_HOURS:24}
+  admin-email: ${ADMIN_EMAIL:}
+  google-client-id: ${GOOGLE_CLIENT_ID:}
+  cors-allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:8081}
+  upload-dir: ${UPLOAD_DIR:uploads}
+  zalopay:
+    app-id: ${ZALOPAY_APP_ID:}
+    key1: ${ZALOPAY_KEY1:}
+    key2: ${ZALOPAY_KEY2:}
+    endpoint: ${ZALOPAY_ENDPOINT:https://sb-openapi.zalopay.vn/v2}
+    callback-url: ${ZALOPAY_CALLBACK_URL:}
+    redirect-url: ${ZALOPAY_REDIRECT_URL:http://localhost:8081/}
+  gemini:
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-2.0-flash}
+  rate-limit:
+    general-per-minute: ${RATE_LIMIT_GENERAL:120}
+    auth-per-minute: ${RATE_LIMIT_AUTH:10}
+
+logging:
+  level:
+    com.fitshoes: INFO

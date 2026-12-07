@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#f3f4f6"/><stop offset="1" stop-color="#dfe3ea"/></radialGradient>
+  <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#d4d4d8"/></linearGradient>
+  <clipPath id="cu"><path d="M150 560 L148 410 Q150 360 195 355 L275 350
+    Q300 410 345 420 Q390 424 410 400
+    L480 420 Q600 462 668 498 Q706 520 702 560 Z"/></clipPath>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<g transform="translate(0,-75)">
+<ellipse cx="420" cy="655" rx="300" ry="26" fill="#000" opacity=".12"/>
+<g transform="rotate(-6 420 500)">
+  <path d="M150 600 L684 600 Q704 602 700 616 Q694 628 676 628 L164 628 Q140 628 140 614 Q140 602 150 600 Z" fill="#a8a29e"/>
+  <path d="M136 552 L700 552 Q714 556 712 578 Q710 600 690 602 L150 602 Q128 600 130 578 Z" fill="#f5f5f4"/>
+  <path d="M140 578 L708 578" stroke="#a8a29e" stroke-width="3" opacity=".25"/>
+  <path d="M150 560 L148 410 Q150 360 195 355 L275 350
+    Q300 410 345 420 Q390 424 410 400
+    L480 420 Q600 462 668 498 Q706 520 702 560 Z" fill="url(#up)"/>
+  <path d="M600 470 Q672 500 700 540 L702 560 L585 560 Q570 510 600 470 Z" fill="#d4d4d8" opacity=".55"/><path d="M148 430 Q140 500 150 548 L215 548 Q200 480 205 400 Z" fill="#d4d4d8"/><path d="M300 520 Q420 470 560 492" stroke="#111827" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M386 388 L422 416" stroke="#f5f5f4" stroke-width="9" stroke-linecap="round"/><path d="M426 406 L462 434" stroke="#f5f5f4" stroke-width="9" stroke-linecap="round"/><path d="M466 424 L502 452" stroke="#f5f5f4" stroke-width="9" stroke-linecap="round"/><path d="M506 440 L542 468" stroke="#f5f5f4" stroke-width="9" stroke-linecap="round"/><path d="M190 362 Q235 348 270 354 Q290 398 330 406" stroke="#1f2937" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/><rect x="138" y="354" width="22" height="70" rx="9" fill="#111827"/>
+</g></g>
+<text x="400" y="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="8" fill="#000" opacity=".18">FITSHOES</text>
+</svg>

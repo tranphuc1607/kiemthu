@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitShoes – Giày dép chính hãng</title>
+  <link rel="icon" href="/images/products/fitrun-air-1.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a href="#/" class="logo"><span class="logo-mark">👟</span><span>Fit<b>Shoes</b></span></a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+  <main id="app" class="container"></main>
+  <footer class="footer">
+    <div class="footer-in">
+      <div>
+        <div class="logo"><span class="logo-mark">👟</span>FitShoes</div>
+        <p>Giày chính hãng cho chạy bộ, tập luyện và mọi ngày. Đổi size miễn phí trong 7 ngày.</p>
+      </div>
+      <div>
+        <h4>Mua sắm</h4>
+        <a href="#/">Tất cả sản phẩm</a>
+        <a href="#/cart">Giỏ hàng</a>
+        <a href="#/orders">Đơn hàng của tôi</a>
+      </div>
+      <div>
+        <h4>Hỗ trợ</h4>
+        <a href="#/profile">Tài khoản</a>
+        <a>Hotline: 1900 0000</a>
+        <a>Giao hàng toàn quốc</a>
+      </div>
+    </div>
+    <div class="copy">© FitShoes – Hệ thống thương mại điện tử giày dép</div>
+  </footer>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <button id="chat-toggle" class="chat-toggle" title="Tư vấn sản phẩm">💬</button>
+  <section id="chat-panel" class="chat-panel hidden">
+    <div class="chat-head"><div><strong>Trợ lý FitShoes</strong><small>Tư vấn giày, giá, size</small></div><button id="chat-close" class="link">✕</button></div>
+    <div id="chat-log" class="chat-log"></div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" maxlength="1000" placeholder="Hỏi về giày, giá, size..." autocomplete="off">
+      <button class="btn small">Gửi</button>
+    </form>
+  </section>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

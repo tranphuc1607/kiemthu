@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#c7d2fe"/></radialGradient>
+  <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#172554"/></linearGradient>
+  <clipPath id="cu"><path d="M150 560 L148 285 Q150 235 195 230 L300 225
+    Q330 285 370 295 Q405 299 420 275
+    L480 400 Q600 462 668 498 Q706 520 702 560 Z"/></clipPath>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<g transform="translate(0,-75)">
+<ellipse cx="420" cy="655" rx="300" ry="26" fill="#000" opacity=".12"/>
+<g transform="rotate(-6 420 500)">
+  <path d="M150 600 L684 600 Q704 602 700 616 Q694 628 676 628 L164 628 Q140 628 140 614 Q140 602 150 600 Z" fill="#dc2626"/>
+  <path d="M132 548 L696 548 Q722 552 716 580 Q708 610 668 612 L158 612 Q124 610 124 584 Q124 556 132 548 Z" fill="#ffffff"/>
+  <path d="M140 578 L708 578" stroke="#dc2626" stroke-width="3" opacity=".25"/>
+  <path d="M150 560 L148 285 Q150 235 195 230 L300 225
+    Q330 285 370 295 Q405 299 420 275
+    L480 400 Q600 462 668 498 Q706 520 702 560 Z" fill="url(#up)"/>
+  <path d="M600 470 Q672 500 700 540 L702 560 L585 560 Q570 510 600 470 Z" fill="#172554" opacity=".55"/><path d="M148 305 Q140 375 150 548 L215 548 Q200 355 205 275 Z" fill="#172554"/><path d="M215 530 Q380 455 600 505" stroke="#f59e0b" stroke-width="20" fill="none" stroke-linecap="round" opacity=".9"/><path d="M316 278 L352 306" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path d="M356 306 L392 334" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path d="M396 334 L432 362" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path d="M436 362 L472 390" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path d="M476 390 L512 418" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><path d="M190 237 Q235 223 295 229 Q315 273 350 281" stroke="#1f2937" stroke-width="10" fill="none" stroke-linecap="round" opacity=".85"/><rect x="138" y="229" width="22" height="70" rx="9" fill="#f59e0b"/>
+</g></g>
+<text x="400" y="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="8" fill="#000" opacity=".18">FITSHOES</text>
+</svg>
